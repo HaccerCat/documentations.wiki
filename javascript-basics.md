@@ -4,7 +4,7 @@ let's learn javascript basics!
 
 
 
-- ### comments 
+`### comments`
 
 
 ```js
@@ -18,7 +18,7 @@ let's learn javascript basics!
 
 
 
-- ### variables
+`### variables`
 
 
 ```js
@@ -39,7 +39,7 @@ y = 2 + z;
 
 
 
-- ### calling functions and methods
+`### calling functions and methods`
 
 
 ```js
@@ -51,7 +51,7 @@ console.log(1); // now on your terminal, number 1 will appear!
 
 
 
-- ### defining your own functions!
+`### defining your own functions!`
 
 ```js
 // there are multiple ways to define functions
@@ -72,7 +72,7 @@ var z = function(arg1) {
 
 
 
-- ### JSON
+`### JSON`
 
 
 ```js
@@ -90,7 +90,23 @@ x.z(1, 2, 3);
 ```
 
 
-- ### handling errors
+`### Arrays`
+
+```js
+var x = [];
+x.push(5);
+console.log(x); // [ 5 ]
+console.log(x[0]); // gets the item at index 0, which is 5
+console.log(x[1]); // x have only 1 item, so it logs 'undefined'
+x.push(6);
+// can be: x.forEach(function(item) {...});
+x.forEach(item => {
+    console.log(item + 1);
+}); // logs 6 then 7.
+```
+
+
+`### handling errors`
 ```js
 try {
     console.log(x);
@@ -101,9 +117,24 @@ try {
 
 
 
-- ### classes and constructors
+`### classes and constructors`
 
 
 ```js
+class MyClass {
+    // constructor function will be called automatically when using 'new' 
+    constructor(arg1) {
+        this.a = arg1;
+    } 
+    show_a() {
+        console.log('a:', this.a);
+    } 
+}
+
+// now to create an instance for our class, we call it with 'new' 
+var instance = new MyClass(0);
+instance.show_a(); // Logs "a: 0"!
+instance.a = 5;
+instance.show_a(); // Logs "a: 5"
 ```
 
