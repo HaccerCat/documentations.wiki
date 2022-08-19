@@ -42,7 +42,7 @@ y = 2 + z;
 
 
 ```js
-// 'console' is a native javascript object, and it have the method 'log' which writes to the terminal (as printf in c)
+// 'console' is a native javascript object, and it have the method 'log' which writes to the terminal
 
 // use () to call a function 
 console.log(1); // now on your terminal, number 1 will appear! 
