@@ -1,10 +1,10 @@
-- ### start
+>### start
 let's learn javascript basics! 
 (taking into consideration you already know a different programming language or some js basics)
 
 
 
-`### comments`
+>### comments
 
 
 ```js
@@ -18,7 +18,7 @@ let's learn javascript basics!
 
 
 
-`### variables`
+>### variables
 
 
 ```js
@@ -39,7 +39,7 @@ y = 2 + z;
 
 
 
-`### calling functions and methods`
+>### calling functions and methods
 
 
 ```js
@@ -51,7 +51,7 @@ console.log(1); // now on your terminal, number 1 will appear!
 
 
 
-`### defining your own functions!`
+>### defining your own functions
 
 ```js
 // there are multiple ways to define functions
@@ -72,7 +72,7 @@ var z = function(arg1) {
 
 
 
-`### JSON`
+>### JSON
 
 
 ```js
@@ -90,7 +90,7 @@ x.z(1, 2, 3);
 ```
 
 
-`### Arrays`
+>### Arrays
 
 ```js
 var x = [];
@@ -106,7 +106,7 @@ x.forEach(item => {
 ```
 
 
-`### handling errors`
+>### handling errors
 ```js
 try {
     console.log(x);
@@ -117,7 +117,7 @@ try {
 
 
 
-`### classes and constructors`
+>### classes and constructors
 
 
 ```js
