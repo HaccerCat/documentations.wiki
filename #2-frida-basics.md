@@ -1,5 +1,6 @@
 run your codes using frida gadget or frida server. I'll be using python to run them.
 
+>### official documentation (recommended)
 [frida's javascript api official documentation](https://frida.re/docs/javascript-api)
 
 ```
@@ -22,7 +23,7 @@ frida.attach(0).create_script(script).load()
 
 
 >### CModule
-we use CModule to use our c codes (refer to frida docs for more info)
+we use CModule to use our c codes without the need of compiling to binary (refer to frida docs for more info)
 
 
 ```js
