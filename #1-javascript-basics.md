@@ -1,4 +1,3 @@
->### start
 let's learn javascript basics! 
 (taking into consideration you already know a different programming language or some js basics)
 
