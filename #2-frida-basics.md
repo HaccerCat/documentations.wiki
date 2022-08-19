@@ -1,8 +1,8 @@
-run your codes using frida gadget or frida server. I'll be using python to run them.
-
 >### official documentation (recommended)
 [frida's javascript api official documentation](https://frida.re/docs/javascript-api)
 
+
+run your codes using frida gadget or frida server. I'll be using python to run them. 
 ```
 pip install frida
 ```
@@ -222,3 +222,5 @@ file.close()
 del file
 frida.attach(0).create_script(script).load()
 ```
+
+
